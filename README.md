@@ -62,7 +62,7 @@ truck-parking-3d/
 ### 1. Clone this repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/truck-parking-3d.git
+git clone https://github.com/SharkyDex/truck-parking-3d.git
 cd truck-parking-3d
 ```
 
